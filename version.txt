@@ -1,3 +1,3 @@
-17
-https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v17.exe
-34348b07a0beeeb7e74b1463f156efdc
+18
+https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v18.exe
+6bedbbf05d2d581c9e16ad0cb283a777
