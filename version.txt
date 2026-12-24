@@ -1,4 +1,4 @@
-27
-https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v27.exe
-5ac4e74a91cdf850729a2bc3ae346cb4
-- Window resizing rebuilt: smooth scaling, no trails or stretching
+28
+https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v28.exe
+e5fb4bf4ec6431b135fb22bd6fd01804
+- New ECU supported: 89663-12391 (496KB)
