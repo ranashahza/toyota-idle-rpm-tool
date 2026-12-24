@@ -1,4 +1,4 @@
-26
-https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v26.exe
-9dfbaedaa76afebcf1f016984b13d4d7
-- Window resizing fixed properly: no stretching, no trails, whole screen scales together
+27
+https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v27.exe
+5ac4e74a91cdf850729a2bc3ae346cb4
+- Window resizing rebuilt: smooth scaling, no trails or stretching
