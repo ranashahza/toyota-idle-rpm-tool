@@ -1,4 +1,4 @@
-25
-https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v25.exe
-e92f71b5165eddc319999303efab030b
-- Window resizing fixed: whole screen now shrinks and grows together
+26
+https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v26.exe
+9dfbaedaa76afebcf1f016984b13d4d7
+- Window resizing fixed properly: no stretching, no trails, whole screen scales together
