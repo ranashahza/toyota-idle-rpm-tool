@@ -1,4 +1,5 @@
-28
-https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v28.exe
-e5fb4bf4ec6431b135fb22bd6fd01804
-- New ECU supported: 89663-12391 (496KB)
+29
+https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v29.exe
+25d9b848022d4eecb966fbdcabc6722c
+- New ECU supported: 89663-06720 (496KB)
+- Protected build: key system same, old keys work
