@@ -1,5 +1,8 @@
-29
-https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v29.exe
-25d9b848022d4eecb966fbdcabc6722c
-- New ECU supported: 89663-06720 (496KB)
-- Protected build: key system same, old keys work
+30
+https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v30.exe
+38880923af702457aa67c39dd0b126c2
+- Toyota Idle RPM Tool v30
+- Hardware ID upgrade: Windows dobara karne se activation nahi tootegi
+- Ek hardware cheez (disk / board / network) badal jaye to bhi wohi key chalegi
+- Purani key chalegi, naya KeyGen nahi chahiye
+- Internet connection required
