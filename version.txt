@@ -1,8 +1,8 @@
-30
-https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v30.exe
-38880923af702457aa67c39dd0b126c2
-- Toyota Idle RPM Tool v30
-- Hardware ID upgrade: Windows dobara karne se activation nahi tootegi
-- Ek hardware cheez (disk / board / network) badal jaye to bhi wohi key chalegi
+31
+https://raw.githubusercontent.com/ranashahza/toyota-idle-rpm-tool/main/Toyota_Idle_RPM_Tool_v31.exe
+2caae934d386ed8ece48c6da35c07587
+- Toyota Idle RPM Tool v31
+- 89663-02Z80 added Cold 1500 / Warm 650 / AC 600 (unverified, car test pending)
+- Hardware ID: Windows dobara karne se activation nahi tootegi
 - Purani key chalegi, naya KeyGen nahi chahiye
 - Internet connection required
